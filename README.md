@@ -3,15 +3,15 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a44,100:14b8a6&height=190&section=header&text=Jonny%20Ponce%20Avilez&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Backend%20%2F%20Full%20Stack%20Developer%20%C2%B7%20Ingeniero%20de%20Sistemas%20colegiado%20(CIP)&descSize=17&descAlignY=58&animation=fadeIn" alt="Jonny Ponce Avilez" />
 
 <a href="https://jspadev.com/nosotros">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=PHP+%2F+Laravel+%C2%B7+Java+%2F+Spring+Boot+%C2%B7+C%23+%2F+.NET;ERP+con+facturaci%C3%B3n+electr%C3%B3nica+SUNAT;APIs+REST+%C2%B7+Colas+%C2%B7+Pruebas+%C2%B7+Docker+%C2%B7+AWS;Desarrollando+software+empresarial+desde+2018" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=PHP+%2F+Laravel+%C2%B7+Node.js+%C2%B7+Python+%2F+FastAPI;ERP+con+facturaci%C3%B3n+electr%C3%B3nica+SUNAT;APIs+REST+%C2%B7+OAuth+2+%C2%B7+CI%2FCD+%C2%B7+Docker+%C2%B7+AWS;Desarrollando+software+empresarial+desde+2018" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://jspadev.com/nosotros"><img src="https://img.shields.io/badge/Portafolio-jspadev.com-0f2a44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/jonnypa/"><img src="https://img.shields.io/badge/LinkedIn-jonnypa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jonny47169@gmail.com"><img src="https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="./cv/Jonny_Ponce_CV_Reclutador_ES.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
-  <a href="./cv/Jonny_Ponce_CV_Recruiter_EN.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
+  <a href="./cv/CV_ATS_ES%2015.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
+  <a href="./cv/Jonny_Ponce_Resume_ATS_EN.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Lima,_Perú-1f2937?style=flat-square" alt="Lima, Perú" />
@@ -30,19 +30,23 @@ nombre:      Jonny Sebastian Ponce Avilez
 rol:         Desarrollador Backend / Full Stack
 formación:   Ingeniero de Sistemas titulado (UCV) · Colegiado CIP N° 398379
 experiencia: Desde 2018 · +15 sistemas empresariales a medida
-enfoque:     [backend, APIs REST, integraciones, facturación electrónica SUNAT]
+stack:       [PHP/Laravel, Node.js/Express, Python/FastAPI, Vue/Nuxt, React/Next.js]
+enfoque:     [backend, APIs REST, integraciones, facturación electrónica SUNAT, CI/CD]
 sectores:    [ERP, salud, logística, banca, retail, educación, construcción]
 modalidad:   [presencial, híbrido, remoto]
 idiomas:     [Español nativo, Inglés intermedio B1]
 ```
 
 - 🧩 Construyo **ERP con facturación electrónica SUNAT** (XML/CDR en S3, colas, Jobs y Scheduler con Redis/Horizon).
-- 🔐 Diseño **APIs REST** con autenticación por tokens (Sanctum), documentación **OpenAPI** y pruebas con **PHPUnit / Pest / JUnit**.
+- 🔐 Diseño **APIs REST** con autenticación por tokens (**Sanctum**) y **OAuth 2**, documentación **OpenAPI** y pruebas con **PHPUnit / Pest / JUnit**.
+- 🐍 Desarrollo APIs con **Python/FastAPI** y backends con **Node.js/Express**.
+- 🏗️ Aplico patrones de diseño como **Factory** y **arquitectura por capas**; conocimientos de **arquitectura hexagonal**.
+- 🛡️ Aplico buenas prácticas **OWASP** y **WAF de Cloudflare**.
 - ⚡ Optimizo **consultas SQL** para grandes volúmenes y cuido la integridad con transacciones y migraciones.
-- 🚀 Despliego en **VPS Linux, Nginx, Docker y AWS** (EC2, RDS, S3).
+- 🚀 Automatizo despliegues con **CI/CD (GitHub Actions y GitLab CI/CD)** en **VPS Linux, Nginx, Docker y AWS** (EC2, RDS, S3).
 - 🤝 Trabajo con **Git/GitLab** (Merge Requests, code review) en sprints.
 
-<sub>🇬🇧 <i>Backend / Full Stack developer and licensed Systems Engineer (Peru) building business software since 2018 — Laravel, Spring Boot, .NET and Python. Open to remote roles.</i></sub>
+<sub>🇬🇧 <i>Backend / Full Stack developer and licensed Systems Engineer (Peru) building business software since 2018 — Laravel, Node.js, Python/FastAPI, Vue and React, with CI/CD, Docker and AWS. Open to remote roles.</i></sub>
 
 ---
 
@@ -72,7 +76,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
   </tr>
   <tr>
     <td><b>Cloud y DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker,aws,azure,cloudflare&perline=11" alt="Cloud y DevOps" /></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker,githubactions,aws,azure,cloudflare&perline=11" alt="Cloud y DevOps" /></td>
   </tr>
   <tr>
     <td><b>Herramientas</b></td>
@@ -86,8 +90,8 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 
 | Periodo | Rol | Empresa | Highlights |
 |:--|:--|:--|:--|
-| **2019 – 2026** | Desarrollador Full Stack | Datos Dezain Estudio E.I.R.L. | +15 sistemas: ERP con SUNAT, salud, logística, banca, educación · Laravel, Spring Boot, .NET, Django, Vue, React |
-| **2018** | Desarrollador de Sistema POS | Vendo Fast | Base de datos, módulos de ventas, inventario, caja y comprobantes · PHP, MySQL |
+| **Dic 2019 – Actualidad** | Desarrollador Full Stack | Datos Dezain Estudio E.I.R.L. | +15 sistemas: ERP con SUNAT, salud, logística, banca, educación · Laravel, Node.js, FastAPI, Django, Vue, React · OAuth 2, CI/CD (GitHub Actions, GitLab), Docker, AWS |
+| **Ene – Dic 2018** | Desarrollador de Sistema POS | Vendo Fast | POS con facturación SUNAT (XML por SOAP), módulos de ventas, inventario, caja y comprobantes · PHP 7 (MVC, PDO), MariaDB, Dompdf, DigitalOcean |
 
 ---
 
@@ -181,7 +185,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 | Dezain Ecommerce | Laravel · Nuxt · Alpine.js · Tailwind CSS |
 | MyERP Móvil | React Native · Expo · TypeScript |
 | App Android de notificaciones de pago | Kotlin · SQLite · API REST |
-| Sistema POS – Vendo Fast | PHP · MySQL · JavaScript · Bootstrap |
+| Sistema POS – Vendo Fast | PHP 7 · MariaDB · PDO · SOAP (SUNAT) · Bootstrap |
 
 </details>
 
