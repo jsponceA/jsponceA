@@ -10,8 +10,8 @@
   <a href="https://jspadev.com/nosotros"><img src="https://img.shields.io/badge/Portafolio-jspadev.com-0f2a44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/jonnypa/"><img src="https://img.shields.io/badge/LinkedIn-jonnypa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jonny47169@gmail.com"><img src="https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="./cv/CV_ATS_ES%2015.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
-  <a href="./cv/Jonny_Ponce_Resume_ATS_EN.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
+  <a href="./cv/Jonny_Ponce_CV_ATS_ES%2011.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
+  <a href="./cv/Jonny_Ponce_Resume_ATS_EN%203.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Lima,_Perú-1f2937?style=flat-square" alt="Lima, Perú" />
