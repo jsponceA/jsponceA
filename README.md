@@ -3,15 +3,15 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a44,100:14b8a6&height=190&section=header&text=Jonny%20Ponce%20Avilez&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Backend%20%2F%20Full%20Stack%20Developer%20%C2%B7%20Ingeniero%20de%20Sistemas%20colegiado%20(CIP)&descSize=17&descAlignY=58&animation=fadeIn" alt="Jonny Ponce Avilez" />
 
 <a href="https://jspadev.com/nosotros">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=PHP+%2F+Laravel+%C2%B7+Node.js+%C2%B7+Python+%2F+FastAPI;ERP+con+facturaci%C3%B3n+electr%C3%B3nica+SUNAT;APIs+REST+%C2%B7+OAuth+2+%C2%B7+CI%2FCD+%C2%B7+Docker+%C2%B7+AWS;Desarrollando+software+empresarial+desde+2018" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=PHP+%2F+Laravel+%C2%B7+Java+%2F+Spring+Boot+%C2%B7+Python;ERP+con+facturaci%C3%B3n+electr%C3%B3nica+SUNAT;APIs+REST+%C2%B7+OAuth+2+%C2%B7+CI%2FCD+%C2%B7+Docker+%C2%B7+AWS;Desarrollando+software+empresarial+desde+2018" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://jspadev.com/nosotros"><img src="https://img.shields.io/badge/Portafolio-jspadev.com-0f2a44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/jonnypa/"><img src="https://img.shields.io/badge/LinkedIn-jonnypa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jonny47169@gmail.com"><img src="https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="./cv/Jonny_Ponce_CV_ATS_ES%2011.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
-  <a href="./cv/Jonny_Ponce_Resume_ATS_EN%203.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
+  <a href="./cv/Jonny_Ponce_CV_ATS_ES%2012.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" /></a>
+  <a href="./cv/Jonny_Ponce_Resume_ATS_EN%204.pdf"><img src="https://img.shields.io/badge/CV-English-14b8a6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Lima,_Perú-1f2937?style=flat-square" alt="Lima, Perú" />
@@ -27,26 +27,27 @@
 
 ```yaml
 nombre:      Jonny Sebastian Ponce Avilez
-rol:         Desarrollador Backend / Full Stack
+rol:         Desarrollador Backend Senior / Full Stack
 formación:   Ingeniero de Sistemas titulado (UCV) · Colegiado CIP N° 398379
 experiencia: Desde 2018 · +15 sistemas empresariales a medida
-stack:       [PHP/Laravel, Node.js/Express, Python/FastAPI, Vue/Nuxt, React/Next.js]
+stack:       [PHP/Laravel, Java/Spring Boot, Python/FastAPI, Vue/Nuxt, React/Next.js, Angular]
 enfoque:     [backend, APIs REST, integraciones, facturación electrónica SUNAT, CI/CD]
 sectores:    [ERP, salud, logística, banca, retail, educación, construcción]
 modalidad:   [presencial, híbrido, remoto]
 idiomas:     [Español nativo, Inglés intermedio B1]
 ```
 
-- 🧩 Construyo **ERP con facturación electrónica SUNAT** (XML/CDR en S3, colas, Jobs y Scheduler con Redis/Horizon).
+- 🧩 Desarrollé un **ERP multiempresa con más de 100 usuarios** y un **módulo propio de facturación electrónica** conectado directamente a SUNAT.
+- ⚙️ Proceso comprobantes y tareas pesadas en segundo plano con colas, Jobs y Scheduler (**Redis/Horizon**) y archivos en S3.
 - 🔐 Diseño **APIs REST** con autenticación por tokens (**Sanctum**) y **OAuth 2**, documentación **OpenAPI** y pruebas con **PHPUnit / Pest / JUnit**.
-- 🐍 Desarrollo APIs con **Python/FastAPI** y backends con **Node.js/Express**.
+- ☕ Desarrollo sistemas con **Java/Spring Boot** y **Angular**, y APIs con **Python/FastAPI**.
 - 🏗️ Aplico patrones de diseño como **Factory** y **arquitectura por capas**; conocimientos de **arquitectura hexagonal**.
 - 🛡️ Aplico buenas prácticas **OWASP** y **WAF de Cloudflare**.
 - ⚡ Optimizo **consultas SQL** para grandes volúmenes y cuido la integridad con transacciones y migraciones.
 - 🚀 Automatizo despliegues con **CI/CD (GitHub Actions y GitLab CI/CD)** en **VPS Linux, Nginx, Docker y AWS** (EC2, RDS, S3).
 - 🤝 Trabajo con **Git/GitLab** (Merge Requests, code review) en sprints.
 
-<sub>🇬🇧 <i>Backend / Full Stack developer and licensed Systems Engineer (Peru) building business software since 2018 — Laravel, Node.js, Python/FastAPI, Vue and React, with CI/CD, Docker and AWS. Open to remote roles.</i></sub>
+<sub>🇬🇧 <i>Backend / Full Stack developer and licensed Systems Engineer (Peru) building business software since 2018 — Laravel, Java/Spring Boot, Python, Vue, React and Angular, with CI/CD, Docker and AWS. Open to remote roles.</i></sub>
 
 ---
 
@@ -76,7 +77,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
   </tr>
   <tr>
     <td><b>Cloud y DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker,githubactions,aws,azure,cloudflare&perline=11" alt="Cloud y DevOps" /></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,nginx,docker,githubactions,aws,cloudflare&perline=11" alt="Cloud y DevOps" /></td>
   </tr>
   <tr>
     <td><b>Herramientas</b></td>
@@ -90,7 +91,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 
 | Periodo | Rol | Empresa | Highlights |
 |:--|:--|:--|:--|
-| **Dic 2019 – Actualidad** | Desarrollador Full Stack | Datos Dezain Estudio E.I.R.L. | +15 sistemas: ERP con SUNAT, salud, logística, banca, educación · Laravel, Node.js, FastAPI, Django, Vue, React · OAuth 2, CI/CD (GitHub Actions, GitLab), Docker, AWS |
+| **Dic 2019 – Actualidad** | Desarrollador Full Stack | Datos Dezain Estudio E.I.R.L. | +15 sistemas: ERP con más de 100 usuarios, módulo propio de SUNAT, salud, logística, banca · Laravel, Spring Boot, FastAPI, Django, Vue, React, Angular · OAuth 2, CI/CD (GitHub Actions, GitLab), Docker, AWS |
 | **Ene – Dic 2018** | Desarrollador de Sistema POS | Vendo Fast | POS con facturación SUNAT (XML por SOAP), módulos de ventas, inventario, caja y comprobantes · PHP 7 (MVC, PDO), MariaDB, Dompdf, DigitalOcean |
 
 ---
@@ -108,22 +109,22 @@ idiomas:     [Español nativo, Inglés intermedio B1]
     <td width="50%" valign="top">
       <img src="./assets/erp_multiempresa.jpg" alt="ERP Multiempresa" />
       <h4>💊 ERP Multiempresa de Insumos y Medicamentos</h4>
-      Compras, stock y ventas de varias empresas en una sola plataforma, con lotes y vencimientos.<br/>
-      <code>Laravel</code> <code>Eloquent</code> <code>PostgreSQL</code> <code>AWS RDS</code> <code>EC2</code>
+      Compras, stock, ventas y facturación de varias empresas en un solo sistema multitenant, con más de 100 usuarios.<br/>
+      <code>Laravel 12</code> <code>Vue 3</code> <code>PostgreSQL</code> <code>Sanctum</code> <code>AWS</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/documental_bancario.jpg" alt="Gestión Documental Bancaria" />
       <h4>🏦 Sistema Documental Bancario</h4>
-      Registro y renovación de licencias, API REST con tokens y SQL optimizado para grandes volúmenes.<br/>
+      Registro y renovación de licencias, conectado a la API del banco para validar los permisos de sus agentes.<br/>
       <code>Laravel</code> <code>Sanctum</code> <code>SQL Server</code> <code>Nginx</code>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/tracking.jpg" alt="Tracking Logístico" />
       <h4>🚢 Plataforma de Tracking Logístico</h4>
-      Seguimiento en tiempo real de embarques marítimos y aéreos con estados, fechas y documentos.<br/>
-      <code>Laravel</code> <code>Vue.js</code> <code>APIs REST</code> <code>SQL Server</code>
+      Migración a la web de un sistema en Visual Basic: embarques marítimos y aéreos con estados, fechas y documentos.<br/>
+      <code>Laravel</code> <code>Vue 3</code> <code>PostgreSQL</code> <code>PWA</code>
     </td>
   </tr>
   <tr>
@@ -136,8 +137,8 @@ idiomas:     [Español nativo, Inglés intermedio B1]
     <td width="50%" valign="top">
       <img src="./assets/historias_clinicas.jpg" alt="Historias Clínicas" />
       <h4>🩺 Historias Clínicas y Citas Médicas</h4>
-      Pacientes, historias clínicas y agenda de citas con autenticación facial.<br/>
-      <code>Laravel</code> <code>Vue.js</code> <code>MariaDB</code> <code>APIs REST</code>
+      Citas, historias clínicas, farmacia, facturación y pagos a médicos, con autenticación facial.<br/>
+      <code>Java</code> <code>Spring Boot</code> <code>Angular</code> <code>PostgreSQL</code>
     </td>
   </tr>
   <tr>
@@ -178,7 +179,9 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 |:--|:--|
 | Intranet empresarial con facturación | Java · Spring Boot · Spring Security · Angular · Oracle · JUnit |
 | POS, ecommerce y biometría dactilar | C# · ASP.NET · Blazor · SQL Server · SourceAFIS |
-| Asistencia y planillas con reconocimiento facial | Python · Django · PostgreSQL |
+| Almacén visual para droguería | Laravel · Vue 3 · PostgreSQL |
+| Control de comedor con huella digital | PHP · C# |
+| Asistencia y planillas con reconocimiento facial y QR | Python · Django · PostgreSQL |
 | Gestión de incidencias técnicas | Laravel · Livewire · MariaDB · Tailwind CSS |
 | Gestión para construcción | Laravel · Filament · MariaDB · PDF |
 | Ecommerce de lentes de contacto | Laravel · Blade · MariaDB · Pasarela de pagos |
@@ -196,7 +199,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 - 🏛️ **Ingeniería de Sistemas** – Universidad César Vallejo · Título profesional (2025)
 - 🛡️ **Ingeniero Colegiado** – Colegio de Ingenieros del Perú, CD Lima · CIP N° 398379 (2026)
 - 💻 **Programa de Desarrollo Web Full Stack** – Academlo (2023)
-- 📜 Spring Boot & Spring Framework – **UNI** · API REST con Laravel – **Udemy** · PHP, C# .NET, Kotlin, SQL Server, Oracle SQL, MySQL – **UNI** · AWS CloudOps (prep), Azure y Oracle Cloud – **Udemy**
+- 📜 **Udemy (2026):** Spring Framework y Spring Boot · Máster Completo Java · Angular · PHP 8, Laravel y Symfony · Laravel y Angular · Python · React · Vue 3 y Nuxt 4 con TypeScript · SQL Server con T-SQL
 
 ---
 
