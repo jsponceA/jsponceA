@@ -169,6 +169,30 @@ idiomas:     [Español nativo, Inglés intermedio B1]
       <code>Laravel</code> <code>Vue.js</code> <code>Quasar</code> <code>Docker</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏢 Intranet Empresarial con Facturación</h4>
+      Intranet tipo ERP con funciones administrativas y de facturación, seguridad con Spring Security y pruebas con JUnit.<br/>
+      <code>Java</code> <code>Spring Boot</code> <code>Spring Security</code> <code>Angular</code> <code>Oracle</code> <code>JUnit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🙂 Asistencia y Planillas con Reconocimiento Facial</h4>
+      Marcación de asistencia con reconocimiento facial o código QR, conectada con la gestión de planillas.<br/>
+      <code>Python</code> <code>Django</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏬 Almacén Visual para Droguería</h4>
+      Vista del almacén por secciones con las cantidades de cada producto según su estado; reemplazó la revisión presencial del stock.<br/>
+      <code>Laravel</code> <code>Vue 3</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🍽️ Control de Comedor con Huella Digital</h4>
+      Entrega automática de tickets de desayuno, almuerzo o cena según el horario, sin repeticiones, al marcar con la huella.<br/>
+      <code>PHP</code> <code>C#</code> <code>Lector de huella</code>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -177,11 +201,7 @@ idiomas:     [Español nativo, Inglés intermedio B1]
 
 | Proyecto | Stack |
 |:--|:--|
-| Intranet empresarial con facturación | Java · Spring Boot · Spring Security · Angular · Oracle · JUnit |
 | POS, ecommerce y biometría dactilar | C# · ASP.NET · Blazor · SQL Server · SourceAFIS |
-| Almacén visual para droguería | Laravel · Vue 3 · PostgreSQL |
-| Control de comedor con huella digital | PHP · C# |
-| Asistencia y planillas con reconocimiento facial y QR | Python · Django · PostgreSQL |
 | Gestión de incidencias técnicas | Laravel · Livewire · MariaDB · Tailwind CSS |
 | Gestión para construcción | Laravel · Filament · MariaDB · PDF |
 | Ecommerce de lentes de contacto | Laravel · Blade · MariaDB · Pasarela de pagos |
